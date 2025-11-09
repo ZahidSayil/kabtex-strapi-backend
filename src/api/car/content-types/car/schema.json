@@ -45,6 +45,9 @@
     "cylinders": {
       "type": "string"
     },
+    "mileage": {
+      "type": "integer"
+    },
     "description": {
       "type": "text"
     }

@@ -454,6 +454,7 @@ export interface ApiCarCar extends Struct.CollectionTypeSchema {
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::car.car'> &
       Schema.Attribute.Private;
     make: Schema.Attribute.String;
+    mileage: Schema.Attribute.Integer;
     model: Schema.Attribute.String;
     price: Schema.Attribute.Integer;
     publishedAt: Schema.Attribute.DateTime;
