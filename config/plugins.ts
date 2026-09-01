@@ -4,7 +4,7 @@ export default ({ env }) => ({
       provider: 'cloudinary',
       providerOptions: {
         cloud_name: env('CLOUDINARY_NAME') || env('CLOUDINARY_CLOUD_NAME'),
-        api_key: env('CLOUDINARY_KEY') || env('CLOUDINARY_API_KEY'),
+        api_key: env('CLOUDINARY_KEY') || env('CLOUDINARY_API_KEY') || env('API_Key') || env('API_KEY'),
         api_secret: env('CLOUDINARY_SECRET') || env('CLOUDINARY_API_SECRET'),
       },
       actionOptions: {
